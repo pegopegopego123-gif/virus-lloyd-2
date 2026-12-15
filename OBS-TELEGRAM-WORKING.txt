@@ -1,0 +1,13 @@
+OBS + Telegram phone WORKING settings
+=====================================
+Base (Canvas):     1206x2622
+Output (Scaled):   400x874
+FPS:               30
+Scene:             Scene 2
+Media:             /Users/mark/Downloads/trythisone.mp4
+Virtual Camera:    On (Program)
+
+Notes:
+- Landscape 1920x1080 works on phone but looks landscape
+- Portrait 1080x1920 works on PC Telegram, GREEN on phone
+- This combo (tall canvas + low scaled output) works on friend's phone
